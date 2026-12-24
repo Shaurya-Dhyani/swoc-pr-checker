@@ -1,0 +1,32 @@
+{
+  "issue": {
+    "html_url": "https://github.com/owner/repo/issues/19",
+    "title": "Add a keyboard shortcuts guide",
+    "state": "open",
+    "assignees": [],
+    "comments": 3,
+    "labels": [
+      {"name": "SWoC"},
+      {"name": "easy"},
+      {"name": "good first issue"},
+      {"name": "documentation"}
+    ]
+  },
+  "pull_requests": [
+    {
+      "number": 24,
+      "title": "Document keyboard shortcuts",
+      "body": "Refs #19",
+      "state": "open",
+      "draft": true,
+      "html_url": "https://github.com/owner/repo/pull/24"
+    },
+    {
+      "number": 25,
+      "title": "Improve the installation guide",
+      "body": "Fixes #190",
+      "state": "open",
+      "html_url": "https://github.com/owner/repo/pull/25"
+    }
+  ]
+}
